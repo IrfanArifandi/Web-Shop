@@ -30,7 +30,7 @@ Platform *e-commerce* *fashion* modern yang menghadirkan koleksi lengkap mulai d
 | :---: | :---: |
 | ![Main Page](https://github.com/user-attachments/assets/538f0e19-cf25-44b8-b38e-9ed11fb2336b) | ![Shop Page](https://github.com/user-attachments/assets/aebf3e09-0c12-482d-9a0a-6b310d62a0cd) |
 
-| Katalog & Filter Produk | Detail Produk |
+| Login Page | Whistlist Page |
 | :---: | :---: |
 | ![Katalog Produk](https://github.com/user-attachments/assets/ffb2b9c4-074d-4ee4-8d0c-a29b32bdec2d) | ![Detail Produk](https://github.com/user-attachments/assets/73c99b52-9f51-4552-8fbc-5b03c930f88d) |
 
