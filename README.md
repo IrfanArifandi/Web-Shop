@@ -25,7 +25,7 @@ Website fashion e-commerce responsif, modern, dan bernuansa editorial minimalis 
 
 3. **Hero Section (Centerpiece GAZU)**:
    - Slogan editorial: `"FASHION THAT MOVES WITH YOU."`
-   - Tipografi raksasa `"GAZU"` dengan visual model berjalan berlapis (*editorial depth*).
+   - Tipografi raksasa `" VIBE WARE"` dengan visual model berjalan berlapis (*editorial depth*).
    - Tombol CTA: `"SHOP NOW"` & `"EXPLORE NEW IN"`.
    - Badge minimalis: `"NEW COLLECTION 2024"`.
 
@@ -46,7 +46,7 @@ Website fashion e-commerce responsif, modern, dan bernuansa editorial minimalis 
    - 🛡️ **QUALITY ASSURED**: Best fashion, best quality
    - 🔒 **SECURE PAYMENT**: 100% secure checkout
 
-7. **"BEST OF GAZU" Product Catalog**:
+7. **"BEST OF  VIBE WARE" Product Catalog**:
    - Filter tab kategori (*All, Men, Women, Kids, Outerwear*).
    - Kartu produk interaktif:
      - Foto studio beresolusi tinggi dengan hover zoom.
@@ -54,7 +54,7 @@ Website fashion e-commerce responsif, modern, dan bernuansa editorial minimalis 
      - Tombol **Quick View Modal** (pilihan size XS-XL, swatch warna, panduan ukuran, deskripsi, stok).
      - Tombol **Quick Add** langsung ke shopping bag.
 
-8. **VIP Newsletter ("JOIN THE GAZU ARCHIVE")**:
+8. **VIP Newsletter ("JOIN THE VIBE WARE ARCHIVE")**:
    - Form pendaftaran email dengan notifikasi sambutan instan.
 
 9. **Editorial Footer**:
